@@ -5,7 +5,7 @@ Let's check how developers can test new features or bug fixes and how fault-tole
 * Two developers will register their micro-services under eureka specifying respectively their zone as developer1 & developer2.
 * For testing the developers will initiate a request setting the favorite zone to their own one.
 
-![Illustration](https://github.com/enadim/spring-cloud-ribbon-extensions/blob/master/puml/context-propagation-favorite-zone-collaboration.png)
+![Illustration](./images/context-propagation-favorite-zone-collaboration.png)
 
 Explanation:
 * Use case 1: Usual usage of the platform without knowing its topology

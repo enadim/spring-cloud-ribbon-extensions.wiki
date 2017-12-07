@@ -37,6 +37,6 @@ Where my-client-name is the ribbon client name
 
 ## Illustration
 
-![Illustration](https://github.com/enadim/spring-cloud-ribbon-extensions/blob/master/puml/favorite-zone.png)
+![Illustration](./images/favorite-zone.png)
 
 Where current() refers to [ExecutionContextHolder](https://github.com/enadim/spring-cloud-ribbon-extensions/tree/master/src/main/java/com/github/enadim/spring/cloud/ribbon/context/ExecutionContextHolder.java).current()

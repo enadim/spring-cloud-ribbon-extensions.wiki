@@ -31,4 +31,4 @@ Where my-client-name is the ribbon client name
 
 ## Illustration
 
-![Illustration](https://github.com/enadim/spring-cloud-ribbon-extensions/blob/master/puml/zone-affinity.png)
+![Illustration](./images/zone-affinity.png)
