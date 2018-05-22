@@ -13,7 +13,7 @@ public class Application{
 }
 
 @Configuration
-@EnableRibbonDynamicMatcher
+@EnableRibbonStrictMetadataMatcher
 public class RibbonClientsConfig {
 }
 ```
@@ -22,14 +22,12 @@ public class RibbonClientsConfig {
 
 #### Default configuration
 ```properties
-ribbon.extensions.rule.dynamic-matcher.enabled=true
-ribbon.extensions.rule.dynamic-matcher.key=dynamic-matcher-key
+ribbon.extensions.rule.strict-metadata-matcher.enabled=true
 ```
 
 #### Customization for a specific ribbon client
 ```properties
-ribbon.extensions.client.my-client-name.rule.dynamic-matcher.enabled=true
-ribbon.extensions.rule.my-client-name.rule.dynamic-matcher.key=my-dynamic-matcher-key
+ribbon.extensions.client.my-client-name.rule.strict-metadata-matcher.enabled=true
 ```
 Where my-client-name is the ribbon client name
 

@@ -17,5 +17,3 @@ Explanation:
 * Use case 7: Developer 2 testing service3 which is running in his desktop
 
 We can combine multiple zuul behind an F5 hardware with no break of the desired outcome.
-
-What are you waiting to use this awesome feature :exclamation:

@@ -10,20 +10,20 @@ maven
 <dependency>
   <groupId>com.github.enadim</groupId>
   <artifactId>spring-cloud-ribbon-extensions</artifactId>
-  <version>1.4.1-SNAPSHOT</version>
+  <version>1.4.5</version>
 </dependency>
 ```
 
 gradle
 ```gradle
 dependencies {
-    compile 'com.github.enadim:spring-cloud-ribbon-extensions:1.4.1'
+    compile 'com.github.enadim:spring-cloud-ribbon-extensions:1.4.5'
 }
 ```
 
 gradle
 ```ivy
-<dependency org="com.github.enadim" name="spring-cloud-ribbon-extensions" rev="1.4.1" />
+<dependency org="com.github.enadim" name="spring-cloud-ribbon-extensions" rev="1.4.5" />
 ```
 
 ## Building
@@ -36,7 +36,7 @@ $ cd spring-cloud-ribbon-extensions
 $ ./gradlew build
 ```
 
-To do a clean build:
+To perform a clean build:
 
 ```sh
 $ ./gradlew clean build
@@ -45,4 +45,9 @@ $ ./gradlew clean build
 To run integration tests:
 ```sh
 $ ./gradlew build -Pit
+```
+
+To run ignore test & coverage failures:
+```sh
+$ ./gradlew build -PignoreFailures
 ```

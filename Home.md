@@ -33,5 +33,5 @@ Ribbon Extensions comes with basic load balancing predicates that can be plugged
 ...
 
 Ribbon Extensions guarantees the sharing of the execution context with a set of default strategies that deals with http requests, asynchronous execution (java, spring,hystrix), jms and stomp messaging, [Feign](https://github.com/OpenFeign/feign) clients, [Zuul](https://github.com/Netflix/zuul/wiki) request front door and [Hystrix](https://github.com/Netflix/Hystrix/wiki) resiliency.
-* USe @EnableContextPropagation at the SpringBootApplication.
+* Use @EnableContextPropagation at the SpringBootApplication.
 
